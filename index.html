@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090b14" />
+  <meta name="description" content="NEXUS OS — интерактивная sci-fi панель управления цифровой вселенной." />
+  <title>NEXUS OS — Digital Universe</title>
+  <link rel="icon" type="image/svg+xml" href="public/favicon.svg" />
+  <link rel="manifest" href="public/manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles/reset.css" />
+  <link rel="stylesheet" href="src/styles/tokens.css" />
+  <link rel="stylesheet" href="src/styles/layout.css" />
+  <link rel="stylesheet" href="src/styles/components.css" />
+  <link rel="stylesheet" href="src/styles/pages.css" />
+  <link rel="stylesheet" href="src/styles/effects.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="app" class="app-shell">
+    <div class="boot-screen" aria-label="Загрузка NEXUS OS">
+      <div class="boot-orb"></div><div class="boot-wordmark">NEXUS<span>_OS</span></div>
+      <div class="boot-track"><i></i></div><p>INITIALIZING DIGITAL UNIVERSE</p>
+    </div>
+  </div>
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="true"></div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
